@@ -33,7 +33,9 @@ Accuracy: 0.9333
 Ranking report:
               precision    recall  f1-score   support
 
-      setosa       1.00      1.00      1.00        10 versicolor       0.90      0.90      0.90        10 virginica       0.90      0.90      0.90        10
+      setosa       1.00      1.00      1.00        10 
+      versicolor   0.90      0.90      0.90        10 
+      virginica    0.90      0.90      0.90        10
 
     accuracy                           0.93        30
    macro avg       0.93      0.93      0.93        30
