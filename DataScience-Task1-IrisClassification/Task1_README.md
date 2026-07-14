@@ -38,8 +38,8 @@ Ranking report:
       virginica    0.90      0.90      0.90        10
 
     accuracy                           0.93        30
-   macro avg       0.93      0.93      0.93        30
-weighted avg       0.93      0.93      0.93        30
+    macro avg      0.93      0.93      0.93        30
+    weighted avg   0.93      0.93      0.93        30
 
 
 Model: K-Nearest Neighbors
@@ -48,13 +48,13 @@ Accuracy: 0.9333
 Ranking report:
               precision    recall  f1-score   support
 
-      setosa       1.00      1.00      1.00        10
-  versicolor       0.83      1.00      0.91        10
-   virginica       1.00      0.80      0.89        10
+      setosa       1.00      1.00      1.00        10 
+      versicolor   0.83      1.00      0.91        10
+      virginica    1.00      0.80      0.89        10
 
     accuracy                           0.93        30
-   macro avg       0.94      0.93      0.93        30
-weighted avg       0.94      0.93      0.93        30
+    macro avg      0.94      0.93      0.93        30
+    weighted avg   0.94      0.93      0.93        30
 
 
 Model: Random Forest
@@ -64,12 +64,12 @@ Ranking report:
               precision    recall  f1-score   support
 
       setosa       1.00      1.00      1.00        10
-  versicolor       0.82      0.90      0.86        10
-   virginica       0.89      0.80      0.84        10
+      versicolor   0.82      0.90      0.86        10 
+      virginica    0.89      0.80      0.84        10
 
     accuracy                           0.90        30
-   macro avg       0.90      0.90      0.90        30
-weighted avg       0.90      0.90      0.90        30
+    macro avg      0.90      0.90      0.90        30
+    weighted avg   0.90      0.90      0.90        30
 
 - Logistic Regression: accuracy = 0.9333
 - K-Nearest Neighbors: accuracy = 0.9333
